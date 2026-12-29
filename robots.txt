@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hedy-aicooks.github.io/china-sourcing-book-hub/sitemap.xml
